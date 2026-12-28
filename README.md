@@ -93,20 +93,27 @@ GD also achieved competitive results, with performance close to Mini-Batch GD.
 
 SGD showed different results across repeated runs because of random data shuffling. Mini-Batch GD also showed small variations between runs.
 
-RMSProp and Adam produced hig<img width="695" height="470" alt="ADAMLOS" src="https://github.com/user-attachments/assets/84bd6e07-1e96-4240-81a1-0106afeb1f93" />
-her WCSS values and lower Silhouette Scores in these experiments.
+
+her WCSS values and lower Silhouette Scores i<img width="780" height="547" 
+n these experiments.
 
 ## 9. Visualizations
 
 ### 9.1 Loss Visualization
 
-![GD Loss](images/gd_loss.png)
+![GD Loss](images/gd_loss.png)<img width="695" height="470" alt="GD2" src="https://github.com/user-attachments/assets/d8ed73d8-0fed-4a19-9583-22e85b8a1354" />
+
 
 ![SGD Loss](images/sgd_loss.png)
+<img width="695" height="470" alt="SGDLOSS" src="https://github.com/user-attachments/assets/1fb1dd19-49e2-4681-a478-139936b69973" />
+
 
 ![Mini-Batch GD Loss](images/minibatch_loss.png)
+<img width="695" height="470" alt="MINIBATCH-LOSS" src="https://github.com/user-attachments/assets/8e320425-5770-43b9-b450-b38368768536" />
 
 ![RMSProp Loss](images/rmsprop_loss.png)
+<img width="695" height="470" alt="RMSLOSS,png" src="https://github.com/user-attachments/assets/160a4be6-9627-4e42-ac78-1990be25b31c" />
+
 
 <img width="750" height="547" alt="ADAMCCLUS" src="https://github.com/user-attachments/assets/e4ece83f-426f-49b0-88a1-8d8cfa8ca6b7" />
 ![Uploading ADAMLOS.png…]()
@@ -114,14 +121,19 @@ her WCSS values and lower Silhouette Scores in these experiments.
 ### 9.2 Cluster Visualization
 
 ![GD Clusters](images/gd_clusters.png)
+<img width="780" height="547" alt="GD1CLUS" src="https://github.com/user-attachments/assets/035d4c8f-7824-430f-8f6c-8b0e481d2c0c" />
 
 ![SGD Clusters](images/sgd_clusters.png)
+<img width="750" height="547" alt="SGDCLUS" src="https://github.com/user-attachments/assets/af973b10-2f99-48db-91a4-6e9acb481d41" />
 
 ![Mini-Batch GD Clusters](images/minibatch_clusters.png)
+<img width="750" height="547" alt="MINIBATCHCLUST" src="https://github.com/user-attachments/assets/45dbacd1-aea3-4844-a14e-3b5342287156" />
 
 ![RMSProp Clusters](images/rmsprop_clusters.png)
+<img width="750" height="547" alt="RMSCLUS" src="https://github.com/user-attachments/assets/0184d76a-f517-4bed-b965-a7be2d2313bd" />
 
 ![Adam Clusters](images/adam_clusters.png)
+<img width="750" height="547" alt="ADAMCCLUS" src="https://github.com/user-attachments/assets/6af463b4-2883-4d4b-8e9d-90befe3e7859" />
 
 ## 10. Conclusion
 
