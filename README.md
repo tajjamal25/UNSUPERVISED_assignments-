@@ -101,7 +101,8 @@ n these experiments.
 
 ### 9.1 Loss Visualization
 
-![GD Loss](images/gd_loss.png)<img width="695" height="470" alt="GD2" src="https://github.com/user-attachments/assets/d8ed73d8-0fed-4a19-9583-22e85b8a1354" />
+![GD Loss](images/gd_loss.png)
+<img width="695" height="470" alt="GD2" src="https://github.com/user-attachments/assets/d8ed73d8-0fed-4a19-9583-22e85b8a1354" />
 
 
 ![SGD Loss](images/sgd_loss.png)
@@ -115,8 +116,10 @@ n these experiments.
 <img width="695" height="470" alt="RMSLOSS,png" src="https://github.com/user-attachments/assets/160a4be6-9627-4e42-ac78-1990be25b31c" />
 
 
-<img width="750" height="547" alt="ADAMCCLUS" src="https://github.com/user-attachments/assets/e4ece83f-426f-49b0-88a1-8d8cfa8ca6b7" />
 ![Uploading ADAMLOS.png…]()
+<img width="695" height="470" alt="ADAMLOS" src="https://github.com/user-attachments/assets/9bf0c987-a49f-467c-be1d-5a0fe176626a" />
+
+
 
 ### 9.2 Cluster Visualization
 
